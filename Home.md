@@ -1,4 +1,7 @@
 Welcome to the lightning-talk wiki!
 
-![Mu](../images/mu.jpg)
-![Phi](images/phi.jpg)
+
+![Mu](https://github.com/nakomis/lightning-talk/wiki/images/mu.jpg)
+
+![Phi](https://github.com/nakomis/lightning-talk/wiki/images/phi.jpg)
+
